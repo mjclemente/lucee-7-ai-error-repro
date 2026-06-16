@@ -1,0 +1,10 @@
+{
+    "name":"lucee7-ai-temperature-repro",
+    "version":"1.0.0",
+    "author":"",
+    "shortDescription":"Minimal reproduction harness for Lucee 7 ClaudeEngine temperature handling.",
+    "private":true,
+    "dependencies":{},
+    "installPaths":{},
+    "scripts":{}
+}

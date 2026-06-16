@@ -1,0 +1,14 @@
+{
+    "name":"lucee7-ai-repro",
+    "openbrowser":false,
+    "cfconfigfile":".cfconfig.json",
+    "web":{
+        "http":{
+            "port":8599
+        },
+        "webroot":"webroot"
+    },
+    "app":{
+        "cfengine":"lucee@7.0.4.34"
+    }
+}
